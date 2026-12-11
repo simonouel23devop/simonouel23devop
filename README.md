@@ -18,16 +18,5 @@
 
 📧 You can contact me on LinkedIn or Email.
 
-💻 Tech Stack :
----------------
-
-<img width="100" height="100" alt="219923809-b86dc415-a0c2-4a38-bc88-ad6cf06395a8" src="https://github.com/user-attachments/assets/08d6d0b1-72f6-489c-a261-30883cb39b98" />
-
-<p>  
-PhP - Html - CSS - MySql - C# - C++ - Wordpress - Unreal engine - Unity - Typescript - Playwright - OBS - Steam/Epic/ps5/ps4/xboxOne/xboxS-X devkit - Postman - Gitbash - Git  
-</p>
-
-
-
 ----------------------------------------------------------------
 
