@@ -3,8 +3,10 @@
 💫 About Me :
 -------------
 
-🔭 I’m currently working on: Indie games demo fps shooter in Unreal Engine using C++ and blueprints.                                        
+🔭 I’m currently working on: Indie games demo fps shooter in Unreal Engine using C++ and blueprints.     
+
 💬 I’m looking to collaborate on: Anything related to programming or 3D modeling - rigging.
+
 🌱 I’m currently learning: C++, C# and Unreal engine and automaton and CI/CD pipeline.
 
 🌐 Socials :
